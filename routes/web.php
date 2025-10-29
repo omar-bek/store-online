@@ -11,8 +11,8 @@ Route::group(
     ],
     function () {
 
-        Route::get('/', function () {
-            return view('welcome');
+        Route::get('test', function () {
+            return view('dashboard.welcome');
         });
     }
 );
